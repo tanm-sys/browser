@@ -8,10 +8,6 @@ An educational playground for experimenting with classical ciphers and modern cr
 
 This project is an interactive, in-browser cryptography playground that allows users to experiment with classic and modern cryptography basics. It's designed for students, enthusiasts, and educators who want to learn and teach cryptography in a hands-on way.
 
-## Demo
-
-[Link to live demo](https://example.com) <!-- Replace with actual link -->
-
 ## Features
 
 *   **Classical Ciphers**: Caesar and Vigenère ciphers with real-time encryption and decryption.
@@ -22,13 +18,15 @@ This project is an interactive, in-browser cryptography playground that allows u
 *   **Explanatory Guidance**: Tooltips and an "About" section with a disclaimer.
 *   **Accessibility**: ARIA attributes and keyboard navigation support.
 
-## Screenshots
-
-<!-- Add screenshots/GIFs here -->
-
 ## Setup
 
-To run the project locally, simply open the `index.html` file in your web browser. No server is required.
+From the repository root, start a local-only server:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1
+```
+
+Open <http://127.0.0.1:8000> in your browser. No build step or package installation is needed. A loopback address provides a [secure context](https://www.w3.org/TR/secure-contexts/), which the browser needs for Web Crypto operations.
 
 ## Technical Highlights
 
