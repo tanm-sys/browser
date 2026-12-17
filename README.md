@@ -1,3 +1,9 @@
+![Cryptography Playground · Explore cryptography in the browser](./docs/assets/readme-masthead.svg)
+
+An educational playground for experimenting with classical ciphers and modern cryptography basics.
+
+---
+
 # In-Browser Cryptography Playground
 
 This project is an interactive, in-browser cryptography playground that allows users to experiment with classic and modern cryptography basics. It's designed for students, enthusiasts, and educators who want to learn and teach cryptography in a hands-on way.
